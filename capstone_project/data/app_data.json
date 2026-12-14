@@ -1,0 +1,75 @@
+{
+  "students": [
+    {
+      "nim": "210211060001",
+      "name": "Budi Santoso",
+      "gpa": 3.35
+    },
+    {
+      "nim": "210211060002",
+      "name": "Citra Wowor",
+      "gpa": 0.0
+    },
+    {
+      "nim": "210211060003",
+      "name": "Dedi Karundeng",
+      "gpa": 0.0
+    }
+  ],
+  "lecturers": [
+    {
+      "nidn": "0012345678",
+      "name": "Dr. Maria Lumentut",
+      "department": "Teknik Informatika"
+    },
+    {
+      "nidn": "0087654321",
+      "name": "Ir. Daniel Pangemanan",
+      "department": "Teknik Informatika"
+    }
+  ],
+  "courses": [
+    {
+      "code": "CSP2171",
+      "name": "Pemrograman Berorientasi Objek",
+      "credits": 3,
+      "capacity": 2,
+      "modules": [
+        "Class & Object",
+        "Inheritance",
+        "Abstraksi",
+        "Eksepsi"
+      ]
+    },
+    {
+      "code": "CSP2101",
+      "name": "Basis Data",
+      "credits": 3,
+      "capacity": 30,
+      "modules": [
+        "ERD",
+        "SQL"
+      ]
+    }
+  ],
+  "enrollments": [
+    {
+      "nim": "210211060001",
+      "course_code": "CSP2171",
+      "nidn": "0012345678",
+      "score": 3.7
+    },
+    {
+      "nim": "210211060002",
+      "course_code": "CSP2171",
+      "nidn": "0012345678",
+      "score": null
+    },
+    {
+      "nim": "210211060001",
+      "course_code": "CSP2101",
+      "nidn": "0087654321",
+      "score": 3.0
+    }
+  ]
+}
